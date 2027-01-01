@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two small games by Turnedone</title>
+<meta name="description" content="Play the demos in your browser. Nothing to install.">
+<meta property="og:title" content="Two small games by Turnedone">
+<meta property="og:description" content="A crooked football agent, and a hero who gets somebody else's job. Play in your browser.">
+<meta property="og:image" content="https://turnedone.github.io/game-demos/superstar.png">
+<meta property="og:url" content="https://turnedone.github.io/game-demos/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: clamp(24px, 5vw, 64px) clamp(16px, 5vw, 64px); background: #0b0d18; color: #e9e6dc; font: 18px/1.5 system-ui, sans-serif; }
+main { max-width: 1120px; margin: auto; }
+h1 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 42px); line-height: 1.15; }
+p { margin: 0 0 16px; }
+.games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px; margin: 32px 0; }
+article { display: flex; flex-direction: column; }
+img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
+h2 { margin: 16px 0 4px; font-size: 24px; }
+.play { align-self: start; margin-top: auto; padding: 10px 28px; border-radius: 6px; background: #f2c14e; color: #14110a; font-weight: 700; text-decoration: none; }
+.play:hover, .play:focus-visible { background: #ffd877; }
+.small { color: #a9abbd; font-size: 15px; }
+.small a { color: inherit; }
+.phone { display: none; padding: 12px 16px; border-radius: 6px; background: #3a2a12; }
+@media (pointer: coarse), (max-width: 700px) { .phone { display: block; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Two small games</h1>
+<p>Early demos that run in your browser, with nothing to install.</p>
+<p class="phone">These need a computer with a keyboard and mouse. Open this page there to play.</p>
+<div class="games">
+<article>
+<a href="superstar/" tabindex="-1" aria-hidden="true"><img src="superstar.png" alt=""></a>
+<h2>The Making of a Superstar</h2>
+<p>You are a broke football agent with a phone, a laptop and the worst striker in Greece. Lie, bribe and text your way to making him famous.</p>
+<a class="play" href="superstar/" aria-label="Play The Making of a Superstar">Play</a>
+</article>
+<article>
+<a href="stolen-jobs/" tabindex="-1" aria-hidden="true"><img src="stolen-jobs.png" alt=""></a>
+<h2>Stolen Jobs</h2>
+<p>An ordinary fantasy quest. Kill ten rats for the old man on the bench. Please do not ask why some of them are ticking.</p>
+<a class="play" href="stolen-jobs/" aria-label="Play Stolen Jobs">Play</a>
+</article>
+</div>
+<p class="small">Your progress is saved in this browser. Contains dark humour and smoking. Pictures were made with AI tools. <a href="https://github.com/Turnedone/game-demos/tree/main/licences">Licences</a> for the fonts and the game engine.</p>
+</main>
+</body>
+</html>
