@@ -4,8 +4,9 @@
 
 - **The Making of a Superstar**: a broke football agent makes the worst striker in Greece famous.
 - **Stolen Jobs**: an ordinary fantasy quest, at first.
+- **The Long Rally**: you are a video game whose player stopped playing. Only the first minutes so far.
 
 They need a computer with a keyboard and mouse. This repository holds only the finished builds.
 
-The games are © Turnedone, all rights reserved. The engine, [Phaser](https://phaser.io), and the fonts have
+The games are © Turnedone, all rights reserved. The engines, [Phaser](https://phaser.io) and [three.js](https://threejs.org), and the fonts have
 their own licences, in `licences/`.
